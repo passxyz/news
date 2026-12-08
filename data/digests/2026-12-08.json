@@ -1,0 +1,1239 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T17:41:04+00:00",
+  "stats": {
+    "items": 100,
+    "sources": 14
+  },
+  "items": [
+    {
+      "title": "Six Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When Their Workflows Were Held",
+      "url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-08T17:23:18Z",
+      "summary": "Rebuilt from public GitHub data: 25 recovered payloads, a canary that got past held workflows, and the commit tell that could have caught the HashiCorp CI attack.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "DoorDash data breach exposes information on over 273 million customers",
+      "url": "https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html",
+      "source": "Security Affairs",
+      "published": "2026-12-08T17:06:14Z",
+      "summary": "DoorDash investigates an AI-assisted breach exposing data linked to 273 million customers, including names, phone numbers and addresses. DoorDash has suffered a data breach that exposed the details of more than 273 million customers, according to breach notification service Have I Been Pwned (HIB...",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Mops Stealer Wants Your ~/.claude Folder: How to Detect It on Developer Machines",
+      "url": "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-08T16:51:50Z",
+      "summary": "Mops Stealer copies .claude, .codex and .gemini folders. How to detect it on Windows endpoints and developer machines, with KQL queries and IOCs.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T16:41:24Z",
+      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "source": "Dark Reading",
+      "published": "2026-12-08T15:35:21Z",
+      "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T15:01:11Z",
+      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+      "url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+      "source": "Wiz Blog",
+      "published": "2026-12-08T14:30:03Z",
+      "summary": "New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Siemens Mendix OIDC Provider",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-08-3.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens ...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Malcolm",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-02-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject f...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Hitachi Energy RTU500 series CMU",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-03-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if ...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-05-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerat...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CEFALY Connected",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-01-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or imperson...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-04-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-09-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an exi...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T11:39:46Z",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T11:35:20Z",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "tags": [
+        "news",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T11:20:18Z",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at t...",
+      "tags": [
+        "news",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T10:49:13Z",
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) rela...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "TeamViewer fixes maximum-severity vulnerability chain allowing remote code execution",
+      "url": "https://securityaffairs.com/204955/security/teamviewer-fixes-maximum-severity-vulnerability-chain-allowing-remote-code-execution.html",
+      "source": "Security Affairs",
+      "published": "2026-12-08T10:25:55Z",
+      "summary": "TeamViewer fixes a critical flaw that could allow remote code execution and urges users to update all clients immediately. TeamViewer released security updates for a critical vulnerability chain in its clients. The company&#8217;s bulletin, TV-2026-1017, tracks it as CVE-2026-125690 (CVSS score o...",
+      "tags": [
+        "news",
+        "vuln",
+        "patch",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T09:57:06Z",
+      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "NRG Energy investigates data theft as LockBit threatens to leak Direct Energy data",
+      "url": "https://securityaffairs.com/204919/data-breach/nrg-energy-investigates-data-theft-as-lockbit-threatens-to-leak-direct-energy-data.html",
+      "source": "Security Affairs",
+      "published": "2026-12-08T09:53:53Z",
+      "summary": "NRG Energy reports customer data theft but says power services remain unaffected; a possible LockBit connection is unconfirmed. NRG Energy has told the SEC that hackers stole company data, including personal details of customers and prospective customers. In a recent SEC filing, Houston-based NRG...",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T08:48:17Z",
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T08:38:40Z",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T07:44:42Z",
+      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the cha...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T07:36:09Z",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08T06:10:57Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has...",
+      "tags": [
+        "news",
+        "vuln",
+        "patch",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T01:25:53Z",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "source": "Dark Reading",
+      "published": "2026-12-07T22:53:21Z",
+      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+      "tags": [
+        "news",
+        "vuln",
+        "patch",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+      "url": "https://socket.dev/blog/github-mops-stealer?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-07T22:38:58Z",
+      "summary": "Socket mapped a Mops Stealer campaign spanning 3,500+ GitHub repositories, using fake software downloads to steal credentials and developer data.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T22:32:02Z",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T22:15:18Z",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "tags": [
+        "news",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "source": "Dark Reading",
+      "published": "2026-12-07T21:35:47Z",
+      "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+      "tags": [
+        "news",
+        "breach",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Threat Landscape Has Evolved. So Has Australia’s Cyber Resilience Playbook.",
+      "url": "https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience",
+      "source": "Wiz Blog",
+      "published": "2026-12-07T19:27:53Z",
+      "summary": "Why a context-informed approach is critical across Enterprise IT, Cloud and OT - and how Wiz accelerates the transformation.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "published": "2026-12-07T19:07:14Z",
+      "summary": "U.S. CISA adds Microsoft Exchange Server vulnerability CVE-2026-145693 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Microsoft Exchange Server flaw, tracked as CVE-2026-145693 (CVSS score of 9.3), to its Known Exploited Vu...",
+      "tags": [
+        "news",
+        "vuln",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T18:25:28Z",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "source": "The Hacker News",
+      "published": "2026-12-07T17:50:04Z",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic atta...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Top AWS re:Invent Announcements for Security Teams in 2026",
+      "url": "https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026",
+      "source": "Wiz Blog",
+      "published": "2026-12-07T17:22:10Z",
+      "summary": "The re:Invent announcements that are most impactful to security teams.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing On-Device Firewall: Block Public Registries and Malicious Domains on Developer Machines",
+      "url": "https://www.stepsecurity.io/blog/introducing-on-device-firewall-block-public-registries-and-malicious-domains-on-developer-machines",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-07T17:16:56Z",
+      "summary": "On-Device Firewall blocks public package registries and malicious domains on developer machines, so every npm and pip install goes through Secure Registry.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
+      "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-07T17:16:56Z",
+      "summary": "This CVSS 10.0 vulnerability affects legacy Gemini issue-triage workflows. Learn how untrusted issue content reaches a runner, why checkout credentials matter, and what to change in your repositories.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays",
+      "url": "https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-07T16:17:48Z",
+      "summary": "NuGet adds staged publishing after years of Patch Tuesday delays, introducing new security controls for package releases and CI/CD workflows.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "source": "The Hacker News",
+      "published": "2026-12-07T16:12:42Z",
+      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying at...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "source": "Dark Reading",
+      "published": "2026-12-07T15:55:18Z",
+      "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "source": "The Hacker News",
+      "published": "2026-12-07T13:44:30Z",
+      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Top 6 AI pentesting tools for mobile applications",
+      "url": "https://www.aikido.dev/blog/top-ai-pentesting-tools-for-mobile-applications",
+      "source": "Aikido Blog",
+      "published": "2026-12-07T13:09:00Z",
+      "summary": "Compare the 6 best AI pentesting tools for mobile applications on coverage, remediation, authentication and more, from Aikido to Novee, Ostorlab, and NowSecure Category: DevSec Tools & Comparisons",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "source": "The Hacker News",
+      "published": "2026-12-07T12:56:26Z",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Su...",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-07T12:00:00Z",
+      "summary": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-14569...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
+      "url": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
+      "source": "Security Affairs",
+      "published": "2026-12-07T11:08:02Z",
+      "summary": "Microsoft warns of an exploited Exchange Server zero-day (CVE-2026-145693) and urges admins to re-enable its emergency mitigation. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook Web Access, the webmail interface of on-premises Exchange Server. The Micros...",
+      "tags": [
+        "news",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AI and hybrid warfare: MI6 warns of growing threats to democracies",
+      "url": "https://securityaffairs.com/204790/intelligence/ai-and-hybrid-warfare-mi6-warns-of-growing-threats-to-democracies.html",
+      "source": "Security Affairs",
+      "published": "2026-12-07T09:12:59Z",
+      "summary": "MI6 chief warns AI is amplifying disinformation and hybrid warfare, calling for human oversight and stronger controls on AI systems. Blaise Metreweli, the head of MI6, chose a forum in Doha to say what many people in security already suspect: AI makes every hostile act bigger, faster and more per...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+      "source": "Aikido Blog",
+      "published": "2026-12-07T08:00:00Z",
+      "summary": "Stolen CI credentials could let an attacker sign and publish HashiCorp releases. No malicious release found yet. Here's what to do until they're rotated. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Pipedream Security Incident: Development Environment Breach, Stolen API Keys, and a Full Platform Shutdown",
+      "url": "https://www.stepsecurity.io/blog/pipedream-security-incident",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-07T04:22:23Z",
+      "summary": "On December 2, an attacker got into Pipedream's development environment and copied some of its code. A day later they exploited a second flaw, joined customer workspaces, and stole static API keys. Pipedream has been offline since December 4. This post covers the confirmed timeline, the open ques...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Transnet declares force majeure after cyber incident disrupts South African ports",
+      "url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
+      "source": "Security Affairs",
+      "published": "2026-12-07T00:12:57Z",
+      "summary": "Transnet declares force majeure after malware disrupts five South African container terminals, forcing NAVIS system isolation. Transnet Port Terminals (TPT) has declared force majeure after a cyber incident hit one of its core systems, and the effects reach all five of its container terminals in ...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 11",
+      "url": "https://securityaffairs.com/204803/ai/security-affairs-ai-cybersecurity-newsletter-round-11.html",
+      "source": "Security Affairs",
+      "published": "2026-12-06T17:17:20Z",
+      "summary": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools available to defenders. AI agents can ...",
+      "tags": [
+        "news",
+        "research"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 125",
+      "url": "https://securityaffairs.com/204778/breaking-news/security-affairs-malware-newsletter-round-125.html",
+      "source": "Security Affairs",
+      "published": "2026-12-06T14:41:08Z",
+      "summary": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal UltraMob: Android and iOS Spyware framework Government Mal...",
+      "tags": [
+        "news",
+        "research"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What are transitive dependencies and how do you secure them?",
+      "url": "https://www.aikido.dev/blog/transitive-dependencies",
+      "source": "Aikido Blog",
+      "published": "2026-12-05T02:00:00Z",
+      "summary": "Transitive dependencies are packages you inherit from your direct dependencies. Learn how to find them and fix the vulnerabilities attackers can reach. Category: News",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "source": "Schneier on Security",
+      "published": "2026-12-04T22:03:12Z",
+      "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217...",
+      "tags": [
+        "analysis"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Top software security tools for fintech and payments",
+      "url": "https://www.aikido.dev/blog/top-software-security-tools-for-fintech",
+      "source": "Aikido Blog",
+      "published": "2026-12-04T21:37:00Z",
+      "summary": "Explore fintech software security tools covering SAST, AI pentesting, SCA, cloud security, and API security for payments and financial apps. Category: DevSec Tools & Comparisons",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
+      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "source": "Dark Reading",
+      "published": "2026-12-04T20:39:25Z",
+      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+      "tags": [
+        "news",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+      "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "source": "Dark Reading",
+      "published": "2026-12-04T18:59:17Z",
+      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+      "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "source": "Dark Reading",
+      "published": "2026-12-04T18:15:04Z",
+      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Socket Zero Introduces Automated Remediation PRs",
+      "url": "https://socket.dev/blog/automated-remediation-prs?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-04T14:43:37Z",
+      "summary": "Put vulnerability remediation on autopilot with automated security patches and intelligent dependency upgrades across your GitHub repositories.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",
+      "url": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available",
+      "source": "Wiz Blog",
+      "published": "2026-12-04T13:00:01Z",
+      "summary": "Give security teams a fast, governed way to break attack paths, using least-privilege and revertible actions deployed inside their own cloud and orchestrated with Green Agent and Wiz Workflows.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-04T12:00:00Z",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based ...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Semgrep recognized in the 2026 Gartner® Magic Quadrant™ for Application Security Testing",
+      "url": "https://semgrep.dev/blog/2026/semgrep-recognized-in-2026-gartner-magic-quadrant",
+      "source": "Semgrep Blog",
+      "published": "2026-12-04T08:00:00Z",
+      "summary": "For second consecutive year, Semgrep has been recognized in the Gartner Magic Quadrant for Application Security Testing.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Top software security tools for healthcare in 2026",
+      "url": "https://www.aikido.dev/blog/top-software-security-tools-for-healthcare",
+      "source": "Aikido Blog",
+      "published": "2026-12-03T23:09:00Z",
+      "summary": "Compare healthcare software security tools for SAST, AI pentesting, SCA, cloud security, and API security. Protect patient-facing applications. Category: DevSec Tools & Comparisons",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+      "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+      "source": "Dark Reading",
+      "published": "2026-12-03T21:47:22Z",
+      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What We Missed: 1Password Breached Via GitHub Account",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+      "source": "Dark Reading",
+      "published": "2026-12-03T20:50:06Z",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration",
+      "url": "https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility",
+      "source": "Wiz Blog",
+      "published": "2026-12-03T20:09:17Z",
+      "summary": "Accelerate post-quantum cryptography migration with Wiz for PQC Readiness: continuous CBOM inventory, Security Graph risk prioritization, and guardrails.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing Socket Zero: Automated Vulnerability Remediation at Scale",
+      "url": "https://socket.dev/blog/zero?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-03T17:01:14Z",
+      "summary": "Socket Zero automates vulnerability remediation with upgrades and targeted patches, including fixes for 100% of known, patchable RubyGems CVEs.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What’s new in Microsoft Security: December 2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-03T17:00:00Z",
+      "summary": "<p>This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/\">What&#8217;s new in Microsoft Security: December 2026</...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+      "source": "Cisco Talos Blog",
+      "published": "2026-12-03T11:00:00Z",
+      "summary": "Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.",
+      "tags": [
+        "research",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Teach Semgrep Guardian Your Codebase in 15 Minutes",
+      "url": "https://semgrep.dev/blog/2026/teach-semgrep-guardian-your-codebase",
+      "source": "Semgrep Blog",
+      "published": "2026-12-03T08:00:00Z",
+      "summary": "So you recently started a free-trial of Semgrep Guardian and want to test that it works? This is your guide. If you're a Semgrep customer with findings, I'll likely write another blog for teams with Semgrep findings across security vulnerabilities, third party dependencies, and secrets.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-03T02:34:26Z",
+      "summary": "<p>Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-na...",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+      "source": "Dark Reading",
+      "published": "2026-12-02T21:57:23Z",
+      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "From Developer Access to Production: The GitHub Attack Path",
+      "url": "https://www.stepsecurity.io/blog/developer-github-cicd-cloud-attack-path",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-02T18:57:39Z",
+      "summary": "How stolen GitHub tokens expose Actions secrets and production access. Learn how credentials are compromised, check for impact, and respond.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
+      "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-02T18:57:39Z",
+      "summary": "PolinRider malware was force-pushed into AsyncAPI, CircuitVerse and Open Food Facts pull requests and ran in CircuitVerse's release CI. How it works, IOCs, and how to check your projects.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "WFX Phantom: The GitHub Actions Secret Stealer That Deletes Its Tracks",
+      "url": "https://www.stepsecurity.io/blog/wfx-phantom-the-github-actions-secret-stealer",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-02T18:57:39Z",
+      "summary": "A coordinated botnet of compromised GitHub accounts launched a widespread attack, opening seemingly harmless pull requests before pushing a malicious shell script directly to default branches. The script, dubbed \"wfx\", executed through GitHub Actions to steal secrets before the attackers quickly ...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "New Alerts UI, Repository Monitoring, and Alert Management Features",
+      "url": "https://socket.dev/blog/new-alerts-ui-and-alert-management?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-02T18:07:28Z",
+      "summary": "Explore Socket’s redesigned Alerts UI, multi-branch repository monitoring, and new tools for resolving findings, searching scans, and filtering security alerts.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "published": "2026-12-02T15:17:48Z",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwh...",
+      "tags": [
+        "investigations",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph",
+      "url": "https://www.wiz.io/blog/introducing-wiz-for-saas-security",
+      "source": "Wiz Blog",
+      "published": "2026-12-02T13:00:00Z",
+      "summary": "SaaS platforms now hold your most sensitive data and run AI agents that can reach your crown jewels and production environments. Wiz brings them into the Security Graph alongside your cloud, so teams can find the toxic combinations that cross between SaaS and cloud.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-01T22:34:57Z",
+      "summary": "<p>Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Socket Firewall Protection for VS Code and Open VSX Extensions Is Now Generally Available",
+      "url": "https://socket.dev/blog/socket-firewall-editor-extensions?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-01T17:10:26Z",
+      "summary": "Socket Firewall Enterprise now protects VS Code and Open VSX extensions with granular security policies, malware blocking, cooldowns, and enforcement telemetry.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-01T17:00:00Z",
+      "summary": "<p>​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Aikido Deep Review caught an XSS in WordPress only 10 minutes after it was committed",
+      "url": "https://www.aikido.dev/blog/wordpress-stored-xss-deep-review",
+      "source": "Aikido Blog",
+      "published": "2026-12-01T15:38:00Z",
+      "summary": "A one-line WordPress change let authors hide JavaScript in images that ran in an admin's browser. Deep Review flagged it 10 minutes after the commit. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Wiz Green Agent is now generally available: Remediate risks at AI speed",
+      "url": "https://www.wiz.io/blog/wiz-green-agent-generally-available",
+      "source": "Wiz Blog",
+      "published": "2026-12-01T13:00:05Z",
+      "summary": "As agentic attacks compress the time to exploit, Wiz helps teams go from investigation to verified fix in minutes at their chosen level of autonomy",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Nextgen Healthcare Mirth Connect",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-01T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and imp...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+      "source": "Cisco Talos Blog",
+      "published": "2026-12-01T11:00:00Z",
+      "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
+      "tags": [
+        "research"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Closing the Cloud Security Loop: From Detection to Prevention",
+      "url": "https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention",
+      "source": "Wiz Blog",
+      "published": "2026-11-30T16:07:24Z",
+      "summary": "How Wiz’s new Cloud Guardrails and Code-to-Cloud Agent close the remediation loop to fix root causes and stop cloud misconfigurations from recurring.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Defending against ARTEX with Microsoft Perception",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-11-29T18:15:41Z",
+      "summary": "<p>ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/\">Defending against...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Preparing for the future AI cryptography break",
+      "url": "https://www.aikido.dev/blog/prepare-for-ai-cryptography-break-rsa",
+      "source": "Aikido Blog",
+      "published": "2026-11-27T20:58:00Z",
+      "summary": "Rumors say AI could break encryption like RSA. Learn what a real break would mean and how a cryptography inventory helps you prepare. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "A Feast for AI: What Wiz Agents are Thankful For",
+      "url": "https://www.wiz.io/blog/what-wiz-agents-are-thankful-for",
+      "source": "Wiz Blog",
+      "published": "2026-11-26T02:10:58Z",
+      "summary": "Grab a slice of Data Pie and pull up a chair. Here’s how Wiz’s Red, Green, and Blue Agents celebrate a quieter, smarter security season.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Risky Biz Podcast: Eliminating Vulnerabilities Without Upgrading Dependencies",
+      "url": "https://socket.dev/blog/eliminating-vulnerabilities-without-upgrading-dependencies?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-11-25T22:50:32Z",
+      "summary": "Socket CEO Feross Aboukhadijeh joins Risky Business Podcast to discuss eliminating open source vulnerabilities at scale without requiring dependency upgrades.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "nginx2root (CVE-2026-123007): HTTP/2 Flaw Lets Attackers Run Code on Unpatched nginx Servers",
+      "url": "https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce",
+      "source": "StepSecurity Blog",
+      "published": "2026-11-25T21:52:14Z",
+      "summary": "nginx 1.31.9 and 1.30.7 fix an HTTP/2 flaw that a public exploit turns into unauthenticated code execution. See what stopped the exploit in our lab, how to patch and confirm the fix, and how to find nginx on developer machines.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Take-Home Test That Runs on Your Work Laptop: Inside the AccuraSoftHire Fake Interview Campaign",
+      "url": "https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines",
+      "source": "StepSecurity Blog",
+      "published": "2026-11-25T21:52:14Z",
+      "summary": "Binance says its $6.34 billion theft began when an engineer ran a fake interview assignment on his work computer. JFrog has now exposed a fake company, AccuraSoftHire, built to run the same trick. We decoded the attacker's server history from a public Ethereum wallet and found npm packages from t...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+      "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
+      "source": "Cisco Talos Blog",
+      "published": "2026-11-25T19:00:00Z",
+      "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
+      "tags": [
+        "research"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Response readiness starts before the next 2shell appears",
+      "url": "https://www.aikido.dev/blog/vulnerability-response-readiness",
+      "source": "Aikido Blog",
+      "published": "2026-11-25T18:54:00Z",
+      "summary": "Attackers now exploit new CVEs within hours. Learn how connecting your cloud, containers and domains ahead of time lets you find affected assets in minutes. Category: News",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-11-25T18:09:06Z",
+      "summary": "<p>The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploita...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-11-25T17:15:00Z",
+      "summary": "<p>We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Inside Agentic Offensive Frameworks: Intent IDs",
+      "url": "https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn",
+      "source": "Wiz Blog",
+      "published": "2026-11-25T14:27:03Z",
+      "summary": "Intent IDs (iNNNN) from agentic offensive frameworks like ARTEX and Cairn are leaking into victim logs. We break down how these counters work in code, how defenders can use them to pace and deconflict attacker activity, and where the signal breaks down.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Deep Review: secure every commit",
+      "url": "https://www.aikido.dev/blog/deep-review-secure-every-commit",
+      "source": "Aikido Blog",
+      "published": "2026-11-25T14:00:00Z",
+      "summary": "Learn how Aikido's Deep Review reasons about your pull requests to find bugs, quality and security issues in your code before your merge. Category: Product Updates",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+      "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
+      "source": "Cisco Talos Blog",
+      "published": "2026-11-25T11:00:00Z",
+      "summary": "The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.",
+      "tags": [
+        "research"
+      ],
+      "lang": "en"
+    }
+  ]
+}
