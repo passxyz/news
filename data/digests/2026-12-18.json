@@ -1,0 +1,1262 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T11:59:37+00:00",
+  "stats": {
+    "items": 100,
+    "sources": 14
+  },
+  "items": [
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T11:24:48Z",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "source": "The Hacker News",
+      "published": "2026-12-18T11:13:35Z",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access ru...",
+      "tags": [
+        "news",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "PHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years",
+      "url": "https://securityaffairs.com/205863/security/php-fixes-15-security-flaws-including-bugs-dating-back-more-than-20-years.html",
+      "source": "Security Affairs",
+      "published": "2026-12-18T10:43:50Z",
+      "summary": "PHP fixes 15 security flaws, including five critical bugs, two of which have remained undetected for over 20 years. The latest PHP security release highlights how old code can remain a security liability for years. The development team has fixed 15 vulnerabilities across all supported PHP version...",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T10:20:40Z",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T09:16:32Z",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source": "The Hacker News",
+      "published": "2026-12-18T08:56:08Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerabi...",
+      "tags": [
+        "news",
+        "vuln",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer",
+      "published": "2026-12-18T08:13:51Z",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "source": "The Hacker News",
+      "published": "2026-12-18T06:04:58Z",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted v...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "source": "The Hacker News",
+      "published": "2026-12-18T06:00:54Z",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account o...",
+      "tags": [
+        "news",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "source": "The Hacker News",
+      "published": "2026-12-18T05:21:43Z",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable...",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "source": "The Hacker News",
+      "published": "2026-12-18T05:21:26Z",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypas...",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "source": "The Hacker News",
+      "published": "2026-12-18T05:18:19Z",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE...",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "published": "2026-12-17T23:40:52Z",
+      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV...",
+      "tags": [
+        "news",
+        "vuln",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()",
+      "url": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-17T23:34:57Z",
+      "summary": "The emergency release addresses a V8 memory corruption flaw discovered through AI-assisted research, with exposure extending to routine JSON request processing.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source": "Dark Reading",
+      "published": "2026-12-17T22:35:32Z",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "source": "Dark Reading",
+      "published": "2026-12-17T21:30:07Z",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-17T21:07:16Z",
+      "summary": "<p>Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/\">How Project Hyenas found a missing refere...",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T20:19:23Z",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Critical Node.js JSON.parse() RCE (CVE-2026-143945)",
+      "url": "https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945",
+      "source": "Aikido Blog",
+      "published": "2026-12-17T20:10:00Z",
+      "summary": "CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T19:48:21Z",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclose...",
+      "tags": [
+        "news",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T19:24:00Z",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T18:55:47Z",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting th...",
+      "tags": [
+        "news",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T17:32:37Z",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "tags": [
+        "news",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing the Socket Shield Partner Program",
+      "url": "https://socket.dev/blog/socket-shield-partner-program?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-17T16:56:19Z",
+      "summary": "Our new channel program launches with 15 strategic partners, including GuidePoint Security, and three tiers of commercial and technical benefits.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T16:38:25Z",
+      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
+      "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
+      "source": "Security Affairs",
+      "published": "2026-12-17T15:01:28Z",
+      "summary": "Orlen&#8217;s Płock refinery is cut off from IT systems and gas trading is halted after a cyberattack. Poland points East. Polish energy group Orlen was hit by a cyberattack on Thursday. The attack forced its Płock refinery to disconnect from IT systems. The company halted gas trading on Poland’s...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T15:01:11Z",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "source": "The Hacker News",
+      "published": "2026-12-17T14:55:00Z",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the tw...",
+      "tags": [
+        "news",
+        "patch",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17T14:27:54Z",
+      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "tags": [
+        "news",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "PHP critical security release, 17 December (CVE-2026-151070, CVE-2026-151113, CVE-2026-150630)",
+      "url": "https://www.aikido.dev/blog/php-security-release-17-december-2026",
+      "source": "Aikido Blog",
+      "published": "2026-12-17T14:00:00Z",
+      "summary": "PHP shipped critical fixes for all supported versions on 17 December 2026, including CVE-2026-151070. Check if you're affected and patch with Aikido Images. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permission...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device.</strong></p> <p>The fo...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts.</strong></p> <p>T...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-07.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter fi...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added three new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <div class=\"ListConta...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-08.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code exec...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, di...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "OFFIS DCMTK",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-351-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service con...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Netis Systems MW5360",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-06.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary command...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "published": "2026-12-17T07:06:58Z",
+      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CV...",
+      "tags": [
+        "news",
+        "vuln",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "source": "Dark Reading",
+      "published": "2026-12-17T06:00:00Z",
+      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "source": "Dark Reading",
+      "published": "2026-12-16T22:23:17Z",
+      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
+      "url": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
+      "source": "Security Affairs",
+      "published": "2026-12-16T22:01:39Z",
+      "summary": "AI-powered hackers reportedly breached a US Justice Department system by exploiting a Microsoft IIS flaw NemesIIS used in widespread attacks. The US Department of Justice has reportedly become the latest victim of AI-powered hackers exploiting recently disclosed Microsoft flaw NemesIIS (CVE-2026-...",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "source": "Dark Reading",
+      "published": "2026-12-16T20:38:20Z",
+      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
+      "url": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
+      "source": "Security Affairs",
+      "published": "2026-12-16T19:15:29Z",
+      "summary": "Germany disrupts Keenadu&#8217;s control servers and alerts infected Android tablet owners. Only a clean firmware update can remove the malware. Germany&#8217;s BSI cut Keenadu&#8217;s control servers and now warns owners of infected Android tablets with a pop-up. The experts warn that only a cle...",
+      "tags": [
+        "news",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
+      "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
+      "source": "Wiz Blog",
+      "published": "2026-12-16T16:00:03Z",
+      "summary": "How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "source": "Dark Reading",
+      "published": "2026-12-16T15:48:55Z",
+      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
+      "url": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html",
+      "source": "Security Affairs",
+      "published": "2026-12-16T14:54:12Z",
+      "summary": "Attackers exploit a critical SAP NetWeaver flaw to forge SAML logins and impersonate privileged users, Onapsis warns. Attackers are exploiting a patched, maximum-severity flaw, tracked as CVE-2026-120017 (CVSS score: 10.0), in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The sof...",
+      "tags": [
+        "news",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What NSPM-19 Means for Securing Federal and Critical Infrastructure",
+      "url": "https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz",
+      "source": "Wiz Blog",
+      "published": "2026-12-16T13:00:00Z",
+      "summary": "NSPM-19 directs federal security and IT leaders to quickly inventory internet exposed systems and remediate risk for high-value systems. Wiz helps automate resource discovery and prioritize true risk through system context.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility",
+      "url": "https://www.wiz.io/blog/wiz-workflows-security-automation",
+      "source": "Wiz Blog",
+      "published": "2026-12-16T13:00:00Z",
+      "summary": "How new remediation templates, Atlassian MCP context, Action Templates, and end-to-end Run History help security teams match the pace of AI-driven threats and rapid development",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+      "url": "https://www.wiz.io/blog/break-the-identity-chain",
+      "source": "Wiz Blog",
+      "published": "2026-12-16T13:00:00Z",
+      "summary": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Hacking the Law",
+      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "source": "Schneier on Security",
+      "published": "2026-12-16T12:02:57Z",
+      "summary": "<p>In 2021 I first <a href=\"https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html\">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p> <p>Someone <a href=\"https://lexifina.com/blog/searching-the-tax-cod...",
+      "tags": [
+        "analysis",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+      "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "source": "Cisco Talos Blog",
+      "published": "2026-12-16T11:00:00Z",
+      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
+      "tags": [
+        "research"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks",
+      "url": "https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html",
+      "source": "Security Affairs",
+      "published": "2026-12-16T09:56:01Z",
+      "summary": "MetLife says a November breach exposed information in its US group benefits portals. It&#8217;s the latest life insurer hit as AI speeds up attacks. MetLife said on Tuesday that a data breach last month exposed some information in its US group benefits portals. It&#8217;s the latest in a string o...",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Beyond the Leaderboard: The Best AI Models for Security Engineering",
+      "url": "https://semgrep.dev/blog/2026/best-ai-models-for-security-engineering",
+      "source": "Semgrep Blog",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "Semgrep's Colosseum Model Study tested 11 AI model-and-harness configurations on finding real vulnerabilities in existing repositories. The top performer's recall was 47.4%, so it missed more than half, and cost per successful scan varied by more than 170x.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Compromised Redis CI/CD environment puts Redis Stack users at risk",
+      "url": "https://www.aikido.dev/blog/redis-github-accounts-compromised",
+      "source": "Aikido Blog",
+      "published": "2026-12-16T04:21:00Z",
+      "summary": "Two compromised Redis engineer accounts pushed secret-dumping GitHub Actions workflows to Redis repos. We assess credentials were likely taken. See what was exposed and how to protect your upgrades. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "published": "2026-12-16T03:00:29Z",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybe...",
+      "tags": [
+        "investigations"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+      "source": "Dark Reading",
+      "published": "2026-12-16T01:00:00Z",
+      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "source": "Dark Reading",
+      "published": "2026-12-15T22:27:20Z",
+      "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+      "tags": [
+        "news",
+        "research"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "source": "Dark Reading",
+      "published": "2026-12-15T22:06:45Z",
+      "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials",
+      "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-15T20:16:42Z",
+      "summary": "Vite 6.4.6, 7.3.8 and 8.x releases fix a dev server flaw that attackers are using to run code and steal AI coding tool and cloud credentials. See what we reproduced in our lab, why the Rolldown version decides exposure on Vite 8, and how to find, fix and hunt for it.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-15T19:15:00Z",
+      "summary": "<p>Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+      "source": "Dark Reading",
+      "published": "2026-12-15T17:46:26Z",
+      "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
+      "tags": [
+        "news",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "bex-co/bex Compromised: CI Secrets Exfiltrated Through Public GitHub Actions Logs",
+      "url": "https://www.stepsecurity.io/blog/bex-co-bex-compromise",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-15T16:15:45Z",
+      "summary": "On December 15, 2026, an attacker pushed commits directly to the main branch of bex-co/bex and used the project's own workflows to write production credentials and Kubernetes Secrets into public GitHub Actions logs. We break down the three stages of the attack, the redactor bypass that made it wo...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+      "url": "https://socket.dev/blog/bex-compromise?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-15T13:10:28Z",
+      "summary": "Malicious commits in AI-native deployment platform Bex bypass secret masking to exfiltrate credentials through public GitHub Actions logs.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing Semgrep Preflight: Catch vulnerabilities and logic bugs before merge with Al code review",
+      "url": "https://semgrep.dev/blog/2026/introducing-semgrep-preflight-ai-review",
+      "source": "Semgrep Blog",
+      "published": "2026-12-15T08:00:00Z",
+      "summary": "Coding agents write faster than people can review. Semgrep Preflight is an agentic workflow that runs on code changes, checking for security issues, logic bugs, and correctness before merge.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "19 Malicious Firefox Add-ons Steal Banking Credentials From Banco do Brasil Corporate Customers",
+      "url": "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-14T18:54:50Z",
+      "summary": "19 malicious Firefox add-ons posing as bank support tools steal passwords, session cookies and one-time codes from Banco do Brasil corporate customers.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-14T18:45:07Z",
+      "summary": "<p>Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.</p> <p>The post <a href=\"https://www.m...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",
+      "url": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+      "source": "Wiz Blog",
+      "published": "2026-12-14T18:17:37Z",
+      "summary": "At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing Sidequest",
+      "url": "https://www.aikido.dev/blog/aikido-sidequest-ai-attacker-decoys",
+      "source": "Aikido Blog",
+      "published": "2026-12-14T14:11:00Z",
+      "summary": "Aikido Sidequest feeds AI attackers fake leads like leaked .env files and exposed git repos, so automated probes burn their time and tokens on decoys. Category: Company Updates",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Top 7 Microsoft Defender for Cloud alternatives in 2026",
+      "url": "https://www.aikido.dev/blog/microsoft-defender-alternatives",
+      "source": "Aikido Blog",
+      "published": "2026-12-12T16:53:00Z",
+      "summary": "Compare seven Microsoft Defender for Cloud alternatives for container fixes, patched images and runtime protection, with clear deployment trade-offs. Category: DevSec Tools & Comparisons",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Top Echo.ai alternatives for hardened container images in 2026",
+      "url": "https://www.aikido.dev/blog/echo-alternatives",
+      "source": "Aikido Blog",
+      "published": "2026-12-12T15:41:00Z",
+      "summary": "Compare the top Echo alternatives in 2026, from tools that patch the base images you already run to hardened catalogs you'd migrate onto. Category: DevSec Tools & Comparisons",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+      "url": "https://socket.dev/blog/zotero-mcp-compromise?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-11T22:14:47Z",
+      "summary": "A compromised Zotero MCP server release on PyPI delivers Windows and macOS malware. Dynamic analysis reveals why both payloads failed to execute as intended.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+      "source": "Schneier on Security",
+      "published": "2026-12-11T22:06:33Z",
+      "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-p...",
+      "tags": [
+        "analysis"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-11T21:40:18Z",
+      "summary": "<p>Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/...",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-11T17:00:00Z",
+      "summary": "<p>To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Testing Aikido Sidequest against an AI attacker",
+      "url": "https://www.aikido.dev/blog/aikido-zen-sidequest-ai-attacker-decoys-testing",
+      "source": "Aikido Blog",
+      "published": "2026-12-11T16:04:00Z",
+      "summary": "We ran the AI attack framework ARTEX against apps protected by Aikido Sidequest. With decoys on, it found 54% fewer vulnerabilities in an hour. Category: Research",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing Wiz Supply Chain Gateway",
+      "url": "https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway",
+      "source": "Wiz Blog",
+      "published": "2026-12-11T14:08:14Z",
+      "summary": "AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and Wiz threat intelligence.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "published": "2026-12-11T13:07:34Z",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning t...",
+      "tags": [
+        "investigations"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What Shipped in November: The Semgrep Agentic AppSec Platform",
+      "url": "https://semgrep.dev/blog/2026/what-shipped-november-2026",
+      "source": "Semgrep Blog",
+      "published": "2026-12-11T06:00:00Z",
+      "summary": "Semgrep launched the Agentic AppSec Platform on November 12, built to keep security in step with the AI agents writing your code. Here are the highlights from 80+ updates, including Supply Chain scanning in Guardian and AI triage at a tenth of the cost.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Users",
+      "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-10T21:49:13Z",
+      "summary": "zotero-mcp-server 0.18.1, published to PyPI on December 10 through the project's own release workflow with valid provenance, runs a dropper on any zotero-mcp command that gives a remote server AppleScript execution on macOS and launches a sandbox-aware implant on Windows. 0.18.2, released hours l...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Top Intruder alternatives for continuous vulnerability monitoring",
+      "url": "https://www.aikido.dev/blog/intruder-alternatives",
+      "source": "Aikido Blog",
+      "published": "2026-12-10T20:56:00Z",
+      "summary": "Compare seven Intruder alternatives for continuous vulnerability monitoring, application fix PRs, release testing, internal IT coverage, and local scanning. Category: DevSec Tools & Comparisons",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+      "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-10T20:37:18Z",
+      "summary": "<p>How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact.</p> <p>The post <a href=\"https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-t...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Planning for the holidays, and your next cybersecurity event",
+      "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+      "source": "Cisco Talos Blog",
+      "published": "2026-12-10T19:00:00Z",
+      "summary": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.",
+      "tags": [
+        "research"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Changelog Podcast: Ahmad Nassri on Securing Software in the Age of AI Agents",
+      "url": "https://socket.dev/blog/changelog-ai-agents?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-10T18:02:04Z",
+      "summary": "Socket CTO Ahmad Nassri joins The Changelog to discuss AI-driven development, package registry security, and the evolution of software supply chain attacks.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Meet Wiz Dev Companion, security that works inside your coding agent",
+      "url": "https://www.wiz.io/blog/introducing-wiz-dev-companion",
+      "source": "Wiz Blog",
+      "published": "2026-12-10T13:29:24Z",
+      "summary": "Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in the session before they can reach the pull request.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Open Source Foundations Warn Against Sorona's Unauthorized Bug Bounty Programs",
+      "url": "https://socket.dev/blog/sorona-bug-bounty?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-10T05:27:31Z",
+      "summary": "OpenJS and Eclipse are warning against Sorona, an unauthorized bug bounty platform facing allegations of collecting vulnerability reports without payment.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "source": "Cisco Talos Blog",
+      "published": "2026-12-10T00:22:19Z",
+      "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.",
+      "tags": [
+        "research",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Top Check Point alternatives for cloud and network security",
+      "url": "https://www.aikido.dev/blog/check-point-alternatives",
+      "source": "Aikido Blog",
+      "published": "2026-12-09T22:39:00Z",
+      "summary": "Discover top Check Point alternatives for cloud and network security with better visibility, automation, and modern DevSecOps integrations. Category: DevSec Tools & Comparisons",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "HashiCorp suspends HCP Terraform after finding unauthorized access",
+      "url": "https://www.aikido.dev/blog/hcp-terraform-unauthorized-access",
+      "source": "Aikido Blog",
+      "published": "2026-12-09T18:36:00Z",
+      "summary": "HashiCorp suspended HCP Terraform after finding unauthorized access. Learn what HashiCorp has confirmed and how HCP Terraform users can get ready to rotate credentials. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX",
+      "url": "https://www.wiz.io/blog/wiz-openvex",
+      "source": "Wiz Blog",
+      "published": "2026-12-09T14:42:29Z",
+      "summary": "Software vendors can now share which vulnerabilities actually affect their products, and Wiz applies that answer automatically across every mutual customer.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Seven Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When Their Workflows Were Held",
+      "url": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-09T14:29:39Z",
+      "summary": "Two compromised HashiCorp bots pushed secret-stealing workflows to 12 repos on December 5. How the attacker adapted when runs were held, and how to catch it.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "NemesIIS and IIS2Bleed - IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know",
+      "url": "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
+      "source": "Wiz Blog",
+      "published": "2026-12-09T11:55:05Z",
+      "summary": "Detect and mitigate NemesIIS (CVE-2026-142748), IIS2Bleed (CVE-2026-145705) and CVE-2026-105519: IIS and ASP.NET vulnerabilities targeted in the wild.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "published": "2026-12-09T00:42:14Z",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email fro...",
+      "tags": [
+        "investigations",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+      "source": "Cisco Talos Blog",
+      "published": "2026-12-08T21:47:53Z",
+      "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
+      "tags": [
+        "research",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-08T19:31:32Z",
+      "summary": "<p>Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targ...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Mops Stealer Wants Your ~/.claude Folder: How to Detect It on Developer Machines",
+      "url": "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-08T16:51:50Z",
+      "summary": "Mops Stealer copies .claude, .codex and .gemini folders. How to detect it on Windows endpoints and developer machines, with KQL queries and IOCs.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+      "url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+      "source": "Wiz Blog",
+      "published": "2026-12-08T14:30:03Z",
+      "summary": "New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Schrödinger's Key: Exposure, Rotation and the Limits of Downstream Verification After A CI Attack",
+      "url": "https://semgrep.dev/blog/2026/hashicorp-stolen-signing-keys",
+      "source": "Semgrep Blog",
+      "published": "2026-12-08T06:00:00Z",
+      "summary": "When a vendor rotates a stolen signing key, customers can't see what else was taken or whether the old key signed anything in the gap. Here's what transparency logs, Sigstore and TUF make visible, and how to keep your own CI keys out of reach.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    }
+  ]
+}
