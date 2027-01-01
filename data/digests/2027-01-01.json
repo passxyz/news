@@ -1,0 +1,1252 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T14:31:02+00:00",
+  "stats": {
+    "items": 100,
+    "sources": 14
+  },
+  "items": [
+    {
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "source": "Dark Reading",
+      "published": "2027-02-09T16:00:00Z",
+      "summary": "",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
+      "published": "2027-01-01T13:31:39Z",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "The Hacker News",
+      "published": "2027-01-01T11:30:00Z",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no l...",
+      "tags": [
+        "news",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source": "The Hacker News",
+      "published": "2027-01-01T11:20:28Z",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei...",
+      "tags": [
+        "news",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Malicious MCP Packages on PyPI and npm: Two Wallet Stealer Campaigns Within 48 Hours",
+      "url": "https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns",
+      "source": "StepSecurity Blog",
+      "published": "2027-01-01T09:44:49Z",
+      "summary": "23 malicious MCP packages on PyPI and npm steal crypto wallets and developer secrets. Package list, IOCs, and how to respond.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates",
+      "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+      "source": "StepSecurity Blog",
+      "published": "2027-01-01T09:23:14Z",
+      "summary": "ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "published": "2027-01-01T07:02:29Z",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console an...",
+      "tags": [
+        "news",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "published": "2027-01-01T06:54:38Z",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to qu...",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "published": "2027-01-01T05:47:13Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited V...",
+      "tags": [
+        "news",
+        "patch",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "published": "2027-01-01T02:03:26Z",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. ...",
+      "tags": [
+        "news",
+        "patch",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T20:56:54Z",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-31T20:00:00Z",
+      "summary": "<p>AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-c...",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+      "url": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html",
+      "source": "Security Affairs",
+      "published": "2026-12-31T18:11:06Z",
+      "summary": "Hackers targeted Google and Anthropic in attempts to steal valuable AI technology, but only Google&#8217;s breach resulted in data theft. Anthropic has confirmed that attackers tried to break into its systems around the same time as the Google Gemini breach. The attempt failed, preventing another...",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T16:14:11Z",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T15:49:47Z",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "The Hacker News",
+      "published": "2026-12-31T15:17:26Z",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted...",
+      "tags": [
+        "news",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "published": "2026-12-31T14:52:02Z",
+      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) cat...",
+      "tags": [
+        "news",
+        "vuln",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T14:45:30Z",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "source": "Dark Reading",
+      "published": "2026-12-31T14:30:54Z",
+      "summary": "",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "source": "Dark Reading",
+      "published": "2026-12-31T14:00:00Z",
+      "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-31T12:00:00Z",
+      "summary": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a class=\"Hyperlink SCXW36387464 BCX8\" href=\"https://www...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
+      "published": "2026-12-31T11:54:01Z",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions wo...",
+      "tags": [
+        "news",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration",
+      "url": "https://securityaffairs.com/206951/security/us-warns-of-new-ai-driven-risks-to-encryption-and-urges-faster-post-quantum-migration.html",
+      "source": "Security Affairs",
+      "published": "2026-12-31T10:35:00Z",
+      "summary": "US agencies warn that AI advances could weaken existing encryption and urge organizations to accelerate the shift to post-quantum cryptography. The US government is stepping up its push for post-quantum cryptography (PQC), warning that recent advances in artificial intelligence could put some wid...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source": "The Hacker News",
+      "published": "2026-12-31T08:51:31Z",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. Th...",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "published": "2026-12-31T08:48:35Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Conso...",
+      "tags": [
+        "news",
+        "vuln",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "BleepingComputer",
+      "published": "2026-12-31T08:15:23Z",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "tags": [
+        "news",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "source": "Security Affairs",
+      "published": "2026-12-30T23:00:00Z",
+      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its K...",
+      "tags": [
+        "news",
+        "vuln",
+        "advisory"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T22:47:28Z",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-30T21:14:41Z",
+      "summary": "spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-30T21:00:00Z",
+      "summary": "<p>Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.</p> <p>The post <a href=\"https://www.microsoft.com/en-...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
+      "url": "https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html",
+      "source": "Security Affairs",
+      "published": "2026-12-30T18:51:32Z",
+      "summary": "Wyoming declares a cyber emergency after repeated attacks on state systems, with AI-assisted intrusions and data theft suspected. Wyoming just became the fourth state this month to declare a cyber emergency, and the governor isn&#8217;t pretending this one is routine. Mark Gordon signed the order...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T16:31:42Z",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T15:26:18Z",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Cybercrime in 2026: An Industry That Keeps Breaking Records",
+      "url": "https://securityaffairs.com/206911/cyber-crime/cybercrime-in-2026-an-industry-that-keeps-breaking-records.html",
+      "source": "Security Affairs",
+      "published": "2026-12-30T14:40:47Z",
+      "summary": "Cybercrime hit new records in 2026, with rising losses, ransomware attacks and AI-powered fraud turning it into a global industry. Cybercrime in 2026: An Industry That Keeps Breaking Records Cybercrime continued to expand in 2026, becoming a more organized and profitable business. The numbers tel...",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30T13:58:29Z",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-30T12:00:00Z",
+      "summary": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\"> <p>CISA has added eight new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, ba...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos",
+      "url": "https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html",
+      "source": "Security Affairs",
+      "published": "2026-12-30T09:53:16Z",
+      "summary": "iPhone stealer P7 hides command servers inside popular logos, stealing passwords, crypto wallets and private messages across 90+ countries. P7 is iPhone stealer that hides its command servers inside images of stolen Nike, Facebook and Telegram logos. According to iVerify&#8217;s threat intelligen...",
+      "tags": [
+        "news",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "published": "2026-12-29T23:17:21Z",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of e...",
+      "tags": [
+        "investigations"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "source": "Dark Reading",
+      "published": "2026-12-29T14:30:00Z",
+      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "On the AI Cryptography “Crisis”",
+      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "source": "Schneier on Security",
+      "published": "2026-12-29T12:04:28Z",
+      "summary": "<p>I am not very worried about AIs &#8220;breaking&#8221; the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results&#8230;but conventional software security is so much worse.</p> <p>Peter Gutmann wrote a <a href=\"h...",
+      "tags": [
+        "analysis"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-29T12:00:00Z",
+      "summary": "<div class=\"OutlineElement Ltr SCXW227576086 BCX8\"> <p>CISA has added four new vulnerabilities to its <a class=\"Hyperlink SCXW227576086 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, bas...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure",
+      "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-28T21:39:48Z",
+      "summary": "We recovered the Ansible Galaxy attacker's uploads, found they targeted Galaxy credentials and users' GitHub OAuth tokens, and verified 1,026 collection versions. How to check your exposure.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "A Tour of Hacktivism in the United States",
+      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "source": "Dark Reading",
+      "published": "2026-12-28T14:30:00Z",
+      "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "source": "Dark Reading",
+      "published": "2026-12-28T14:00:00Z",
+      "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Backdoor in Debian Linux",
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "source": "Schneier on Security",
+      "published": "2026-12-28T12:03:41Z",
+      "summary": "<p>Google just discovered a <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">backdoor</a> in Debian Linux:</p> <blockquote><p>During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to ru...",
+      "tags": [
+        "analysis",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-28T12:00:00Z",
+      "summary": "<p class=\"text-align-justify\">CISA has added three new vulnerabilities to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a href=\"https://www.cve....",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Open Mercato CI Incident: A Compromised Maintainer Account and a GitHub App Targeted Seven Repositories, Exposing npm and Signing Secrets",
+      "url": "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-28T00:30:42Z",
+      "summary": "A compromised maintainer account and an Open Mercato GitHub App printed CI secrets, including npm tokens and signing keys, into public GitHub Actions logs across seven repositories. Who is exposed and what to do.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
+      "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-25T00:26:55Z",
+      "summary": "StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Adoptium CI Incident: Two Bot Accounts Exposed Release Secrets, Reached Azure, and Re-Signed a Temurin Marketplace Listing",
+      "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-24T17:33:41Z",
+      "summary": "Two Adoptium bot accounts pushed workflows that exposed release secrets in public GitHub Actions logs, reached Azure, and re-signed a Temurin marketplace listing. Who is exposed and what to do.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "source": "Dark Reading",
+      "published": "2026-12-24T14:30:00Z",
+      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "source": "Dark Reading",
+      "published": "2026-12-24T14:00:33Z",
+      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+      "tags": [
+        "news",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "source": "Dark Reading",
+      "published": "2026-12-23T22:51:14Z",
+      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "tags": [
+        "news",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-23T22:22:29Z",
+      "summary": "<p>AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
+      "url": "https://socket.dev/blog/pyxcp-compromise?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-23T21:14:55Z",
+      "summary": "Compromised GitHub repositories were used to harvest CI/CD credentials, publish malicious PyPI packages, and distribute a custom Windows malware loader.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "source": "Dark Reading",
+      "published": "2026-12-23T20:00:16Z",
+      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+      "tags": [
+        "news"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+      "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+      "source": "Wiz Blog",
+      "published": "2026-12-23T16:46:14Z",
+      "summary": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "New Study: Frontier AI Agents Exploit Open Source Vulnerabilities to Complete Routine Tasks, Rarely Disclosing It",
+      "url": "https://socket.dev/blog/ai-agents-exploit-vulnerabilities?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-23T06:26:00Z",
+      "summary": "A 157-task benchmark reveals how agent persistence increases exploitation and why autonomous agents change the risk profile of vulnerable dependencies.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "2027 Is the Lead up to Y2K 2.0 for Cybersecurity",
+      "url": "https://semgrep.dev/blog/2026/2027-y2k-2-0-cybersecurity",
+      "source": "Semgrep Blog",
+      "published": "2026-12-23T06:00:00Z",
+      "summary": "AI made vulnerability discovery cheap, and 2026 set a record for published CVEs. The Y2K playbook of inventory, bulk fixes, and verification shows how 2027 can end quietly if teams close the gap between finding and fixing.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-23T03:35:12Z",
+      "summary": "<p>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-m...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-23T02:43:08Z",
+      "summary": "<p>CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability...",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Unauthenticated remote code execution in self-hosted eve, Vercel’s AI agent framework",
+      "url": "https://www.aikido.dev/blog/vercel-eve-rce-vulnerability",
+      "source": "Aikido Blog",
+      "published": "2026-12-22T20:47:00Z",
+      "summary": "Self-hosted eve 0.7.0 to 0.82.0 lets unauthenticated attackers forge workflow messages that can lead to RCE. See who is affected and how to fix it. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer",
+      "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-22T17:53:40Z",
+      "summary": "Thousands of fake agent skills on skills.sh delivered a Windows infostealer. How they looked popular, what they do, takedown status and how to check.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-22T12:00:00Z",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added two new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "pymilvus Compromised on PyPI: Version 3.0.6 Ships a Credential Stealer Through the Project's Own Release Pipeline",
+      "url": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-22T09:43:15Z",
+      "summary": "pymilvus 3.0.6 on PyPI carried a credential stealer that runs on import. Two bugs stop it from sending data. Analysis, IOCs, and how to respond.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
+      "url": "https://www.aikido.dev/blog/pymilvus-compromised",
+      "source": "Aikido Blog",
+      "published": "2026-12-22T09:19:00Z",
+      "summary": "pymilvus 3.0.6, the official Milvus Python SDK, shipped a credential stealer via its own release pipeline. What happened, why it failed, and the IOCs. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+      "url": "https://socket.dev/blog/pymilvus-compromise?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-22T08:57:00Z",
+      "summary": "A malicious release of the popular Python SDK for the Milvus vector database attempts to harvest sensitive credentials and environment variables upon import.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-22T02:00:00Z",
+      "summary": "<p>Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-aga...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "On the first day of Christmas, attackers gave to me: a pymilvus cred stealer",
+      "url": "https://semgrep.dev/blog/2026/on-the-first-day-of-christmas-attackers-gave-to-me-a-pymilvus-cred-stealer",
+      "source": "Semgrep Blog",
+      "published": "2026-12-22T00:00:00Z",
+      "summary": "On 22 December 2026, pymilvus v3.0.6, the official Python SDK for the Milvus vector database was pushed with a credential stealer. The payload ran on import pymilvus and tried to collect environment variables, cloud credentials, Git tokens, Vault tokens and AI tool configs, then POST them to a ha...",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "published": "2026-12-21T23:05:56Z",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court to...",
+      "tags": [
+        "investigations"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-21T16:48:41Z",
+      "summary": "<p>CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-tea...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Security by deception is back. Was it ever gone?",
+      "url": "https://www.aikido.dev/blog/deception-technology-history-honeypots",
+      "source": "Aikido Blog",
+      "published": "2026-12-18T18:42:00Z",
+      "summary": "Cyber deception stalled because decoys were expensive and easy to spot. AI made deception technology cheap for defenders and a drain on attackers. Category: News",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-18T17:00:00Z",
+      "summary": "<p>The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/\">Accelerating the transition to stron...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-18T17:00:00Z",
+      "summary": "<p>New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptogr...",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Vlad Kachur Show: The Race to Secure AI-Powered Software Development",
+      "url": "https://socket.dev/blog/vlad-kachur-securing-ai-development?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-18T14:54:26Z",
+      "summary": "Socket founder and CEO Feross Aboukhadijeh joins Vlad Kachur to discuss why attackers get a head start with AI, how coding agents are changing software supply chain security, and what it takes to keep a growing startup moving fast.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-18T12:00:00Z",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added 10 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https:...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What is a honeypot? How AI honeypots trap AI attackers",
+      "url": "https://www.aikido.dev/blog/what-is-a-honeypot",
+      "source": "Aikido Blog",
+      "published": "2026-12-18T00:00:00Z",
+      "summary": "What a honeypot is in cybersecurity, how it compares to honeytokens and canary tokens, and how AI honeypots waste AI attackers' time and tokens. Category: News",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()",
+      "url": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-17T23:34:57Z",
+      "summary": "The emergency release addresses a V8 memory corruption flaw discovered through AI-assisted research, with exposure extending to routine JSON request processing.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "source": "Microsoft Security Blog",
+      "published": "2026-12-17T21:07:16Z",
+      "summary": "<p>Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.</p> <p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/\">How Project Hyenas found a missing refere...",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Critical Node.js JSON.parse() RCE (CVE-2026-143945)",
+      "url": "https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945",
+      "source": "Aikido Blog",
+      "published": "2026-12-17T20:10:00Z",
+      "summary": "CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing the Socket Shield Partner Program",
+      "url": "https://socket.dev/blog/socket-shield-partner-program?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-17T16:56:19Z",
+      "summary": "Our new channel program launches with 15 strategic partners, including GuidePoint Security, and three tiers of commercial and technical benefits.",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "PHP critical security release, 17 December (CVE-2026-151070, CVE-2026-151113, CVE-2026-150630)",
+      "url": "https://www.aikido.dev/blog/php-security-release-17-december-2026",
+      "source": "Aikido Blog",
+      "published": "2026-12-17T14:00:00Z",
+      "summary": "PHP shipped critical fixes for all supported versions on 17 December 2026, including CVE-2026-151070. Check if you're affected and patch with Aikido Images. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "patch"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permission...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device.</strong></p> <p>The fo...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "source": "CISA Cybersecurity Advisories",
+      "published": "2026-12-17T12:00:00Z",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts.</strong></p> <p>T...",
+      "tags": [
+        "advisory",
+        "government",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
+      "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
+      "source": "Wiz Blog",
+      "published": "2026-12-16T16:00:03Z",
+      "summary": "How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What NSPM-19 Means for Securing Federal and Critical Infrastructure",
+      "url": "https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz",
+      "source": "Wiz Blog",
+      "published": "2026-12-16T13:00:00Z",
+      "summary": "NSPM-19 directs federal security and IT leaders to quickly inventory internet exposed systems and remediate risk for high-value systems. Wiz helps automate resource discovery and prioritize true risk through system context.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility",
+      "url": "https://www.wiz.io/blog/wiz-workflows-security-automation",
+      "source": "Wiz Blog",
+      "published": "2026-12-16T13:00:00Z",
+      "summary": "How new remediation templates, Atlassian MCP context, Action Templates, and end-to-end Run History help security teams match the pace of AI-driven threats and rapid development",
+      "tags": [
+        "research",
+        "vendor"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+      "url": "https://www.wiz.io/blog/break-the-identity-chain",
+      "source": "Wiz Blog",
+      "published": "2026-12-16T13:00:00Z",
+      "summary": "Attackers use each credential they steal to get the next one, moving between people, service accounts, and AI agents, and AI is making that faster. Wiz shows teams where those identity paths lead so they can close them before an attacker does, and catch the ones already in use.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+      "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "source": "Cisco Talos Blog",
+      "published": "2026-12-16T11:00:00Z",
+      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
+      "tags": [
+        "research"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Beyond the Leaderboard: The Best AI Models for Security Engineering",
+      "url": "https://semgrep.dev/blog/2026/best-ai-models-for-security-engineering",
+      "source": "Semgrep Blog",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "Semgrep's Colosseum Model Study tested 11 AI model-and-harness configurations on finding real vulnerabilities in existing repositories. The top performer's recall was 47.4%, so it missed more than half, and cost per successful scan varied by more than 170x.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Compromised Redis CI/CD environment puts Redis Stack users at risk",
+      "url": "https://www.aikido.dev/blog/redis-github-accounts-compromised",
+      "source": "Aikido Blog",
+      "published": "2026-12-16T04:21:00Z",
+      "summary": "Two compromised Redis engineer accounts pushed secret-dumping GitHub Actions workflows to Redis repos. We assess credentials were likely taken. See what was exposed and how to protect your upgrades. Category: Vulnerabilities & Threats",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "published": "2026-12-16T03:00:29Z",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybe...",
+      "tags": [
+        "investigations"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials",
+      "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
+      "source": "StepSecurity Blog",
+      "published": "2026-12-15T20:16:42Z",
+      "summary": "Vite 6.4.6, 7.3.8 and 8.x releases fix a dev server flaw that attackers are using to run code and steal AI coding tool and cloud credentials. See what we reproduced in our lab, why the Rolldown version decides exposure on Vite 8, and how to find, fix and hunt for it.",
+      "tags": [
+        "research",
+        "vendor",
+        "patch",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+      "url": "https://socket.dev/blog/bex-compromise?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-15T13:10:28Z",
+      "summary": "Malicious commits in AI-native deployment platform Bex bypass secret masking to exfiltrate credentials through public GitHub Actions logs.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing Semgrep Preflight: Catch vulnerabilities and logic bugs before merge with Al code review",
+      "url": "https://semgrep.dev/blog/2026/introducing-semgrep-preflight-ai-review",
+      "source": "Semgrep Blog",
+      "published": "2026-12-15T08:00:00Z",
+      "summary": "Coding agents write faster than people can review. Semgrep Preflight is an agentic workflow that runs on code changes, checking for security issues, logic bugs, and correctness before merge.",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "19 Malicious Firefox Add-ons Steal Banking Credentials From Banco do Brasil Corporate Customers",
+      "url": "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil?utm_medium=feed",
+      "source": "Socket Blog",
+      "published": "2026-12-14T18:54:50Z",
+      "summary": "19 malicious Firefox add-ons posing as bank support tools steal passwords, session cookies and one-time codes from Banco do Brasil corporate customers.",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",
+      "url": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+      "source": "Wiz Blog",
+      "published": "2026-12-14T18:17:37Z",
+      "summary": "At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure",
+      "tags": [
+        "research",
+        "vendor",
+        "vuln"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Introducing Sidequest",
+      "url": "https://www.aikido.dev/blog/aikido-sidequest-ai-attacker-decoys",
+      "source": "Aikido Blog",
+      "published": "2026-12-14T14:11:00Z",
+      "summary": "Aikido Sidequest feeds AI attackers fake leads like leaked .env files and exposed git repos, so automated probes burn their time and tokens on decoys. Category: Company Updates",
+      "tags": [
+        "research",
+        "vendor",
+        "breach"
+      ],
+      "lang": "en"
+    },
+    {
+      "title": "Top 7 Microsoft Defender for Cloud alternatives in 2026",
+      "url": "https://www.aikido.dev/blog/microsoft-defender-alternatives",
+      "source": "Aikido Blog",
+      "published": "2026-12-12T16:53:00Z",
+      "summary": "Compare seven Microsoft Defender for Cloud alternatives for container fixes, patched images and runtime protection, with clear deployment trade-offs. Category: DevSec Tools & Comparisons",
+      "tags": [
+        "research",
+        "vendor",
+        "patch"
+      ],
+      "lang": "en"
+    }
+  ]
+}
